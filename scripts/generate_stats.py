@@ -112,7 +112,7 @@ def header():
     mono = 'font-family="Consolas,Menlo,monospace"'
     body += text(40, 56, "$ whoami", 14, MUTED, extra=mono)
     body += text(38, 112, "MeeThox", 52, "url(#accent)", 800)
-    body += text(40, 146, "Developer. Always learning, always building.", 18, TEXT)
+    body += text(40, 146, "Main developer at McAffen. Always learning, always building.", 18, TEXT)
     x = 40
     for name in ["Kotlin", "Python", "JavaScript", "HTML"]:
         width = len(name) * 8 + 40
@@ -120,7 +120,7 @@ def header():
         body += f'<circle cx="{x + 17}" cy="183" r="4.5" fill="{LANG_COLORS[name]}"/>'
         body += text(x + 28, 188, name, 13)
         x += width + 10
-    return svg(224, "MeeThox, Developer", body)
+    return svg(224, "MeeThox, main developer at McAffen", body)
 
 
 def stats(collection, repos):
