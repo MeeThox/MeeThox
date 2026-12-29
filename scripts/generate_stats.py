@@ -29,6 +29,7 @@ query($login: String!) {
       totalCommitContributions
       totalPullRequestContributions
       totalIssueContributions
+      restrictedContributionsCount
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount contributionLevel } }
@@ -137,6 +138,10 @@ def stats(collection, repos):
         ("Stars earned", stars),
     ]
     positions = [(292, 20, 172), (470, 20, 172), (648, 20, 172), (292, 98, 261), (559, 98, 261)]
+    private = collection.get("restrictedContributionsCount", 0)
+    if private:
+        tiles.append(("Private contributions", private))
+        positions[3:] = [(292, 98, 172), (470, 98, 172), (648, 98, 172)]
     for (label, value), (x, y, width) in zip(tiles, positions):
         body += rect(x, y, width, 72, PANEL, 12)
         body += text(x + 18, y + 35, f"{value:,}", 24, TEXT, 700)
