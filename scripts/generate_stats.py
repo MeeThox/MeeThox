@@ -19,7 +19,7 @@ LANG_COLORS = {
     "Kotlin": "#A97BFF", "Python": "#4B8BBE", "JavaScript": "#F1E05A",
     "HTML": "#E34C26", "CSS": "#8A63D2", "TypeScript": "#3178C6",
     "Java": "#D18A2C", "Shell": "#89E051", "C": "#9A9A9A",
-    "C++": "#F34B7D", "C#": "#3FA34D", "Go": "#00ADD8", "Rust": "#DEA584",
+    "C++": "#F34B7D", "PHP": "#777BB4", "C#": "#3FA34D", "Go": "#00ADD8", "Rust": "#DEA584",
 }
 
 QUERY = """
@@ -115,7 +115,7 @@ def header():
     body += text(38, 112, "MeeThox", 52, "url(#accent)", 800)
     body += text(40, 146, "Main developer at McAffen. Always learning, always building.", 18, TEXT)
     x = 40
-    for name in ["Kotlin", "Python", "JavaScript", "HTML"]:
+    for name in ["Kotlin", "Java", "TypeScript", "JavaScript", "Python", "C#", "PHP"]:
         width = len(name) * 8 + 40
         body += rect(x, 168, width, 30, PANEL, 15, f'stroke="{BORDER}"')
         body += f'<circle cx="{x + 17}" cy="183" r="4.5" fill="{LANG_COLORS[name]}"/>'

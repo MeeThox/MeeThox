@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/header.svg" width="100%" alt="MeeThox, main developer at McAffen. Kotlin, Python, JavaScript, HTML." />
+  <img src="./profile/header.svg" width="100%" alt="MeeThox, main developer at McAffen. Kotlin, Java, TypeScript, JavaScript, Python, C# and PHP." />
 </p>
 
 <p align="center">
@@ -17,10 +17,22 @@
 
 <p align="center">Currently the main developer at <a href="https://github.com/McAffen"><b>McAffen</b></a>.</p>
 
-<h3 align="center">🛠️ Tech Stack</h3>
+<p align="center">
+  🎮 Game concepts<br />
+  🧩 Large Minecraft plugins such as core systems<br />
+  ⚙️ Engines inside Minecraft
+</p>
+
+<h3 align="center">🛠️ Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,python,javascript,html&theme=dark" alt="Kotlin, Python, JavaScript and HTML" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,python,cs,php,html,css&theme=dark" alt="Kotlin, Java, TypeScript, JavaScript, Python, C#, PHP, HTML and CSS" />
+</p>
+
+<h3 align="center">🧰 Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=idea,vscode,git,docker&theme=dark" alt="IntelliJ IDEA, VS Code, Git and Docker" />
 </p>
 
 <h3 align="center">📊 GitHub Statistics</h3>
